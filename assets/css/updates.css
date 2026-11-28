@@ -1,22 +1,159 @@
+body {
+  --global-theme-color: #65518f;
+  font-family: "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+html[data-theme="dark"] body {
+  --global-theme-color: #c4afe9;
+}
+
+.post .post-title,
+.post h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+
+.post .post-title {
+  font-size: 2.65rem;
+  line-height: 1.2;
+}
+
+.post .post-title .font-weight-bold {
+  font-weight: inherit !important;
+}
+
+.post .post-header .desc {
+  margin-top: 0.65rem;
+  color: var(--global-text-color-light, #666);
+  font-size: 0.96rem;
+}
+
+.post .profile .more-info {
+  font-family: inherit;
+}
+
+.home-sections {
+  clear: both;
+  padding-top: 0.7rem;
+}
+
+.home-section {
+  margin-top: 2.5rem;
+}
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--global-divider-color, #ddd);
+}
+
+.section-heading h2,
+.folvyn-media-section h2 {
+  margin: 0;
+  font-size: 1.65rem;
+  line-height: 1.3;
+}
+
+.section-link {
+  font-size: 0.82rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.publications .title {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 0.3rem;
+}
+
+.publications .author,
+.publications .periodical {
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.publications .author em {
+  font-style: normal;
+  font-weight: 600;
+}
+
+.publications ol.bibliography > li {
+  margin-bottom: 1.8rem;
+}
+
+.publications .links {
+  margin-top: 0.5rem;
+}
+
+.publications h2.year {
+  font-size: 1.5rem;
+}
+
 .news td {
-  line-height: 1.6;
-  padding-bottom: 1.2rem;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  padding-bottom: 1.35rem;
 }
 
 .news th {
   white-space: nowrap;
   padding-top: 0.35rem;
   padding-right: 1.25rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--global-text-color-light, #666);
+}
+
+.news-lead {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-right: 0.2rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.news-icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.news-icon--paper {
+  color: var(--global-theme-color, #65518f);
+}
+
+.news-icon--award {
+  color: #94712d;
+}
+
+html[data-theme="dark"] .news-icon--award {
+  color: #d7b977;
 }
 
 .folvyn-news-card {
   display: flex;
   align-items: center;
-  gap: 1rem;
-  max-width: 36rem;
-  margin: 0.9rem 0 0.2rem;
+  gap: 0.85rem;
+  max-width: 25rem;
+  margin: 0.75rem 0 0.2rem;
   border: 1px solid var(--global-divider-color, #ddd);
-  border-radius: 0.6rem;
+  border-radius: 0.45rem;
   overflow: hidden;
   color: var(--global-text-color, #222);
   text-decoration: none;
@@ -27,6 +164,7 @@
 .folvyn-news-card:focus-visible {
   border-color: var(--global-theme-color, #b509ac);
   text-decoration: none;
+  color: var(--global-text-color, #222);
 }
 
 .folvyn-news-card:focus-visible,
@@ -35,22 +173,51 @@
   outline-offset: 3px;
 }
 
-.folvyn-news-card img {
-  width: 42%;
-  height: auto;
+.folvyn-news-thumbnail {
+  position: relative;
+  display: block;
+  width: 45%;
+  max-width: 180px;
   flex-shrink: 0;
+}
+
+.folvyn-news-thumbnail img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.folvyn-play {
+  position: absolute;
+  right: 0.4rem;
+  bottom: 0.4rem;
+  display: grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
   background: #fff;
+  color: #244453;
+  box-shadow: 0 1px 5px #0003;
+}
+
+.folvyn-play svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  fill: currentColor;
 }
 
 .folvyn-news-card-text {
   display: grid;
-  gap: 0.2rem;
-  padding: 0.75rem 0.75rem 0.75rem 0;
-  font-size: 0.9rem;
+  gap: 0.1rem;
+  padding: 0.6rem 0.65rem 0.6rem 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
 }
 
 .folvyn-news-card-text strong {
-  font-size: 1.1rem;
+  font-size: 0.95rem;
 }
 
 .folvyn-news-card-action {
@@ -61,6 +228,10 @@
 .folvyn-award {
   color: var(--global-theme-color, #b509ac);
   font-weight: 600;
+}
+
+.folvyn-contact {
+  font-size: 0.95rem;
 }
 
 .folvyn-facts {
@@ -106,6 +277,8 @@
 .folvyn-media-section h2 {
   scroll-margin-top: 5rem;
   margin-bottom: 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--global-divider-color, #ddd);
 }
 
 .folvyn-video-frame,
@@ -142,6 +315,19 @@
 }
 
 @media (max-width: 575px) {
+  .post .post-title {
+    font-size: 2.25rem;
+  }
+
+  .section-heading h2,
+  .folvyn-media-section h2 {
+    font-size: 1.45rem;
+  }
+
+  .section-heading {
+    margin-bottom: 1.2rem;
+  }
+
   .news table,
   .news tbody,
   .news tr,
@@ -166,7 +352,7 @@
   }
 
   .folvyn-news-card-text {
-    font-size: 0.82rem;
+    font-size: 0.75rem;
   }
 
   .folvyn-facts {
