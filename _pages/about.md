@@ -12,11 +12,11 @@ profile:
     <p>ASTAPLE | EEE, <strong>HK PolyU</strong></p>
     <p><em>Yaxin Xiao</em></p>
 
-selected_papers: false # rendered explicitly below, before news
+selected_papers: false # rendered explicitly below, after news
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: false # rendered explicitly below, after publications
+  enabled: false # rendered explicitly below, before publications
   scrollable: false
   limit: 3
 
@@ -79,19 +79,19 @@ latest_posts:
 <p><strong>Recent venues:</strong> NeurIPS, ICCV, AAAI, IEEE TDSC, ACL, and ICDE. A fuller publication list is available on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page, and a <a href="{{ '/assets/pdf/yaxin-xiao-cv-2026-11.pdf' | relative_url }}">CV (PDF)</a> is also available.</p>
 
 <div class="home-sections">
-  <section class="home-section" aria-labelledby="selected-publications">
-    <header class="section-heading">
-      <h2 id="selected-publications">Selected Publications</h2>
-      <a class="section-link" href="{{ '/publications/' | relative_url }}">Full publication list <span aria-hidden="true">&rarr;</span></a>
-    </header>
-    {% include selected_papers.liquid %}
-  </section>
-
   <section class="home-section" aria-labelledby="news-updates">
     <header class="section-heading">
       <h2 id="news-updates">News &amp; Updates</h2>
       <a class="section-link" href="{{ '/news/' | relative_url }}">All news <span aria-hidden="true">&rarr;</span></a>
     </header>
     {% include news.liquid limit=true %}
+  </section>
+
+  <section class="home-section" aria-labelledby="selected-publications">
+    <header class="section-heading">
+      <h2 id="selected-publications">Selected Publications</h2>
+      <a class="section-link" href="{{ '/publications/' | relative_url }}">Full publication list <span aria-hidden="true">&rarr;</span></a>
+    </header>
+    {% include selected_papers.liquid %}
   </section>
 </div>
