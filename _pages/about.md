@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261128-3">
 
 <style>
   .post-title::after {
@@ -76,7 +76,7 @@ latest_posts:
 
 <p>Previously, she was a Postdoctoral Fellow at <a href="https://www.polyu.edu.hk/" target="_blank" rel="noopener noreferrer"><strong>HK PolyU</strong></a>, supervised by <a href="https://haibohu.org" target="_blank" rel="noopener noreferrer">Prof. Haibo Hu</a> and <a href="https://www.qingqingye.net/" target="_blank" rel="noopener noreferrer">Prof. Qingqing Ye</a>. She received her Ph.D. from <a href="https://www.polyu.edu.hk/" target="_blank" rel="noopener noreferrer"><strong>PolyU</strong></a> supervised by <a href="https://haibohu.org" target="_blank" rel="noopener noreferrer">Prof. Haibo Hu</a> under the support of the <strong>Hong Kong PhD Fellowship Scheme (HKPFS)</strong>, and earned both her B.Eng. and M.Eng. degrees from <a href="https://www.zju.edu.cn/english/main.htm" target="_blank" rel="noopener noreferrer"><strong>Zhejiang University</strong></a>.</p>
 
-<p><strong>Recent venues:</strong> NeurIPS, ICCV, AAAI, IEEE TDSC, ACL, and ICDE. A fuller publication list is available on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page, and a <a href="{{ '/assets/pdf/yaxin-xiao-cv.pdf' | relative_url }}">CV (PDF)</a> is also available.</p>
+<p><strong>Recent venues:</strong> NeurIPS, ICCV, AAAI, IEEE TDSC, ACL, and ICDE. A fuller publication list is available on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page, and a <a href="{{ '/assets/pdf/yaxin-xiao-cv-2026-11.pdf' | relative_url }}">CV (PDF)</a> is also available.</p>
 
 <div class="home-sections">
   <section class="home-section" aria-labelledby="selected-publications">

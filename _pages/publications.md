@@ -9,7 +9,7 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
-<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261128-3">
 
 <!-- Bibsearch Feature -->
 

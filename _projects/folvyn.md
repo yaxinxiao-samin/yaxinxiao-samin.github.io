@@ -9,7 +9,7 @@ category: research
 related_publications: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261128-3">
 
 <div class="folvyn-project">
   <p class="folvyn-award">PolyU Micro Fund 2026/27 &middot; Category A &middot; HK$20,000 seed funding</p>

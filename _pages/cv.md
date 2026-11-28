@@ -4,7 +4,7 @@ permalink: /cv/
 title: CV
 nav: false
 nav_order: 3
-cv_pdf: /assets/pdf/yaxin-xiao-cv.pdf
+cv_pdf: /assets/pdf/yaxin-xiao-cv-2026-11.pdf
 cv_format: rendercv # options: rendercv, jsonresume
 description: Curriculum vitae, research background, and selected achievements.
 toc:
