@@ -1,8 +1,10 @@
 ---
 layout: page
-title: news
+title: News
 permalink: /news/
-published: false
+published: true
 ---
+
+<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}">
 
 {% include news.liquid %}

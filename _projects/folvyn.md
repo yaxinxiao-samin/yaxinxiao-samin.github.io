@@ -1,0 +1,49 @@
+---
+layout: page
+title: Folvyn
+description: AI for confidential documents
+permalink: /projects/folvyn/
+img: assets/img/folvyn-cover.png
+importance: 1
+category: research
+related_publications: false
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}">
+
+<div class="folvyn-project">
+  <p class="folvyn-award">PolyU Micro Fund 2026/27 &middot; Category A</p>
+  <p><strong>Use AI. Keep confidential documents local.</strong> Folvyn combines online AI planning with local document processing for confidential document workflows.</p>
+
+  <dl class="folvyn-facts">
+    <div><dt>Person-in-Charge (PIC)</dt><dd>Yaxin Xiao</dd></div>
+    <div><dt>Funding institution</dt><dd>The Hong Kong Polytechnic University</dd></div>
+    <div><dt>Award date</dt><dd>25 November 2026</dd></div>
+  </dl>
+
+  <nav class="folvyn-actions" aria-label="Folvyn project resources">
+    <a href="#video">Watch video</a>
+    <a href="#slides">View slides</a>
+    <a href="https://docs.google.com/presentation/d/138bLGvnmy7TAZI73mkyEDFZdHNiuYRiR/edit" target="_blank" rel="noopener noreferrer">Open PowerPoint &nearr;</a>
+  </nav>
+
+  <section class="folvyn-media-section" aria-labelledby="video">
+    <h2 id="video">Project video</h2>
+    <div class="folvyn-video-frame">
+      <iframe src="https://drive.google.com/file/d/1VLuetYTcaOEYved4zUVgA2e0YJaTyFRy/preview" title="Folvyn project video in English" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+    </div>
+    <p class="folvyn-media-link"><a href="https://drive.google.com/file/d/1VLuetYTcaOEYved4zUVgA2e0YJaTyFRy/view" target="_blank" rel="noopener noreferrer">Open video in Google Drive &nearr;</a></p>
+  </section>
+
+  <section class="folvyn-media-section" aria-labelledby="slides">
+    <h2 id="slides">Presentation</h2>
+    <div class="folvyn-slides-frame">
+      <iframe src="https://drive.google.com/file/d/1ubq2FdDzTZwnWP2v2VcrCEBNC9lnaC4Q/preview" title="Folvyn presentation, 13 slides" loading="lazy" allowfullscreen></iframe>
+    </div>
+    <p class="folvyn-media-link">
+      <a href="https://drive.google.com/file/d/1ubq2FdDzTZwnWP2v2VcrCEBNC9lnaC4Q/view" target="_blank" rel="noopener noreferrer">Open PDF &nearr;</a>
+      <span aria-hidden="true"> &middot; </span>
+      <a href="https://docs.google.com/presentation/d/138bLGvnmy7TAZI73mkyEDFZdHNiuYRiR/edit" target="_blank" rel="noopener noreferrer">Open PowerPoint &nearr;</a>
+    </p>
+  </section>
+</div>
