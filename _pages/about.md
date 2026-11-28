@@ -12,11 +12,11 @@ profile:
     <p>ASTAPLE | EEE, <strong>HK PolyU</strong></p>
     <p><em>Yaxin Xiao</em></p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # rendered explicitly below, before news
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true
+  enabled: false # rendered explicitly below, after publications
   scrollable: false
   limit: 3
 
@@ -29,16 +29,6 @@ latest_posts:
 <link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}">
 
 <style>
-  .post-title {
-    font-weight: 400 !important;
-    font-family: inherit !important;
-  }
-
-  .post-title .font-weight-bold {
-    font-weight: inherit !important;
-    font-family: inherit !important;
-  }
-
   .post-title::after {
     content: "（肖 雅馨）";
     font-size: 0.7em;
@@ -87,3 +77,21 @@ latest_posts:
 <p>Previously, she was a Postdoctoral Fellow at <a href="https://www.polyu.edu.hk/" target="_blank" rel="noopener noreferrer"><strong>HK PolyU</strong></a>, supervised by <a href="https://haibohu.org" target="_blank" rel="noopener noreferrer">Prof. Haibo Hu</a> and <a href="https://www.qingqingye.net/" target="_blank" rel="noopener noreferrer">Prof. Qingqing Ye</a>. She received her Ph.D. from <a href="https://www.polyu.edu.hk/" target="_blank" rel="noopener noreferrer"><strong>PolyU</strong></a> supervised by <a href="https://haibohu.org" target="_blank" rel="noopener noreferrer">Prof. Haibo Hu</a> under the support of the <strong>Hong Kong PhD Fellowship Scheme (HKPFS)</strong>, and earned both her B.Eng. and M.Eng. degrees from <a href="https://www.zju.edu.cn/english/main.htm" target="_blank" rel="noopener noreferrer"><strong>Zhejiang University</strong></a>.</p>
 
 <p><strong>Recent venues:</strong> NeurIPS, ICCV, AAAI, IEEE TDSC, ACL, and ICDE. A fuller publication list is available on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page, and a <a href="{{ '/assets/pdf/yaxin-xiao-cv.pdf' | relative_url }}">CV (PDF)</a> is also available.</p>
+
+<div class="home-sections">
+  <section class="home-section" aria-labelledby="selected-publications">
+    <header class="section-heading">
+      <h2 id="selected-publications">Selected Publications</h2>
+      <a class="section-link" href="{{ '/publications/' | relative_url }}">Full publication list <span aria-hidden="true">&rarr;</span></a>
+    </header>
+    {% include selected_papers.liquid %}
+  </section>
+
+  <section class="home-section" aria-labelledby="news-updates">
+    <header class="section-heading">
+      <h2 id="news-updates">News &amp; Updates</h2>
+      <a class="section-link" href="{{ '/news/' | relative_url }}">All news <span aria-hidden="true">&rarr;</span></a>
+    </header>
+    {% include news.liquid limit=true %}
+  </section>
+</div>

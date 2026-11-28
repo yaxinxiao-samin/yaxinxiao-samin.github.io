@@ -3,7 +3,7 @@ layout: page
 title: Folvyn
 description: AI for confidential documents
 permalink: /projects/folvyn/
-img: assets/img/folvyn-cover.png
+img: assets/img/folvyn-animation.jpg
 importance: 1
 category: research
 related_publications: false
@@ -12,7 +12,7 @@ related_publications: false
 <link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}">
 
 <div class="folvyn-project">
-  <p class="folvyn-award">PolyU Micro Fund 2026/27 &middot; Category A</p>
+  <p class="folvyn-award">PolyU Micro Fund 2026/27 &middot; Category A &middot; HK$20,000 seed funding</p>
   <p><strong>Use AI. Keep confidential documents local.</strong> Folvyn combines online AI planning with local document processing for confidential document workflows.</p>
 
   <dl class="folvyn-facts">
@@ -20,6 +20,8 @@ related_publications: false
     <div><dt>Funding institution</dt><dd>The Hong Kong Polytechnic University</dd></div>
     <div><dt>Award date</dt><dd>25 November 2026</dd></div>
   </dl>
+
+  <p class="folvyn-contact">Interested in Folvyn? <a href="mailto:samin-yaxin.xiao@polyu.edu.hk?subject=Folvyn%20enquiry">Contact our team</a> to discuss the project or potential collaboration.</p>
 
   <nav class="folvyn-actions" aria-label="Folvyn project resources">
     <a href="#video">Watch video</a>
