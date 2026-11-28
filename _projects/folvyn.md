@@ -24,7 +24,7 @@ related_publications: false
   <nav class="folvyn-actions" aria-label="Folvyn project resources">
     <a href="#video">Watch video</a>
     <a href="#slides">View slides</a>
-    <a href="https://docs.google.com/presentation/d/138bLGvnmy7TAZI73mkyEDFZdHNiuYRiR/edit" target="_blank" rel="noopener noreferrer">Open PowerPoint &nearr;</a>
+    <a href="https://docs.google.com/presentation/d/138bLGvnmy7TAZI73mkyEDFZdHNiuYRiR/edit" target="_blank" rel="noopener noreferrer">Open PowerPoint &#8599;</a>
   </nav>
 
   <section class="folvyn-media-section" aria-labelledby="video">
@@ -32,7 +32,7 @@ related_publications: false
     <div class="folvyn-video-frame">
       <iframe src="https://drive.google.com/file/d/1VLuetYTcaOEYved4zUVgA2e0YJaTyFRy/preview" title="Folvyn project video in English" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     </div>
-    <p class="folvyn-media-link"><a href="https://drive.google.com/file/d/1VLuetYTcaOEYved4zUVgA2e0YJaTyFRy/view" target="_blank" rel="noopener noreferrer">Open video in Google Drive &nearr;</a></p>
+    <p class="folvyn-media-link"><a href="https://drive.google.com/file/d/1VLuetYTcaOEYved4zUVgA2e0YJaTyFRy/view" target="_blank" rel="noopener noreferrer">Open video in Google Drive &#8599;</a></p>
   </section>
 
   <section class="folvyn-media-section" aria-labelledby="slides">
@@ -41,9 +41,9 @@ related_publications: false
       <iframe src="https://drive.google.com/file/d/1ubq2FdDzTZwnWP2v2VcrCEBNC9lnaC4Q/preview" title="Folvyn presentation, 13 slides" loading="lazy" allowfullscreen></iframe>
     </div>
     <p class="folvyn-media-link">
-      <a href="https://drive.google.com/file/d/1ubq2FdDzTZwnWP2v2VcrCEBNC9lnaC4Q/view" target="_blank" rel="noopener noreferrer">Open PDF &nearr;</a>
+      <a href="https://drive.google.com/file/d/1ubq2FdDzTZwnWP2v2VcrCEBNC9lnaC4Q/view" target="_blank" rel="noopener noreferrer">Open PDF &#8599;</a>
       <span aria-hidden="true"> &middot; </span>
-      <a href="https://docs.google.com/presentation/d/138bLGvnmy7TAZI73mkyEDFZdHNiuYRiR/edit" target="_blank" rel="noopener noreferrer">Open PowerPoint &nearr;</a>
+      <a href="https://docs.google.com/presentation/d/138bLGvnmy7TAZI73mkyEDFZdHNiuYRiR/edit" target="_blank" rel="noopener noreferrer">Open PowerPoint &#8599;</a>
     </p>
   </section>
 </div>
