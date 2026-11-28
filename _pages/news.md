@@ -5,6 +5,6 @@ permalink: /news/
 published: true
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261128-3">
+<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261128-4">
 
 {% include news.liquid %}
