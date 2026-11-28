@@ -178,27 +178,13 @@ html[data-theme="dark"] body {
   white-space: nowrap;
 }
 
-.news-icon {
-  width: 1.1rem;
-  height: 1.1rem;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+.news-icon-emoji {
+  display: inline-block;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  font-size: 1.65rem;
+  font-weight: 400;
+  line-height: 1;
   flex-shrink: 0;
-}
-
-.news-icon--paper {
-  color: var(--global-theme-color, #65518f);
-}
-
-.news-icon--award {
-  color: #94712d;
-}
-
-html[data-theme="dark"] .news-icon--award {
-  color: #d7b977;
 }
 
 .folvyn-news-card {
@@ -355,13 +341,19 @@ html[data-theme="dark"] .news-icon--award {
   min-height: 360px;
 }
 
-.folvyn-video-frame iframe,
+.folvyn-video-frame video,
 .folvyn-slides-frame iframe {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   border: 0;
+}
+
+.folvyn-video-frame video {
+  display: block;
+  object-fit: contain;
+  background: #000;
 }
 
 .folvyn-media-link {

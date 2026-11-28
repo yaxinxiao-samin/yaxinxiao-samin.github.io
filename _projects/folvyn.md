@@ -9,7 +9,7 @@ category: research
 related_publications: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261128-4">
+<link rel="stylesheet" href="{{ '/assets/css/updates.css' | relative_url }}?v=20261128-5">
 
 <div class="folvyn-project">
   <p class="folvyn-award">PolyU Micro Fund 2026/27 &middot; Category A &middot; HK$20,000 seed funding</p>
@@ -32,9 +32,12 @@ related_publications: false
   <section class="folvyn-media-section" aria-labelledby="video">
     <h2 id="video">Project video</h2>
     <div class="folvyn-video-frame">
-      <iframe src="https://drive.google.com/file/d/1VLuetYTcaOEYved4zUVgA2e0YJaTyFRy/preview" title="Folvyn project video in English" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      <video controls playsinline preload="metadata" poster="{{ '/assets/img/folvyn-video-poster.png' | relative_url }}" aria-label="Folvyn project video in English, 1080p">
+        <source src="{{ '/assets/video/folvyn-en-1080p.mp4' | relative_url }}" type="video/mp4">
+        <a href="{{ '/assets/video/folvyn-en-1080p.mp4' | relative_url }}">Download the Folvyn video</a>.
+      </video>
     </div>
-    <p class="folvyn-media-link"><a href="https://drive.google.com/file/d/1VLuetYTcaOEYved4zUVgA2e0YJaTyFRy/view" target="_blank" rel="noopener noreferrer">Open video in Google Drive &#8599;</a></p>
+    <p class="folvyn-media-link"><a href="{{ '/assets/video/folvyn-en-1080p.mp4' | relative_url }}" download>Download video (1080p)</a> <span aria-hidden="true">&middot;</span> <a href="https://drive.google.com/file/d/1VLuetYTcaOEYved4zUVgA2e0YJaTyFRy/view" target="_blank" rel="noopener noreferrer">Google Drive &#8599;</a></p>
   </section>
 
   <section class="folvyn-media-section" aria-labelledby="slides">
