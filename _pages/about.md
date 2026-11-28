@@ -6,7 +6,7 @@ subtitle: Machine Learning Privacy and Security Researcher
 
 profile:
   align: right
-  image: yaxin-profile-full.jpg
+  image: yaxin-profile-2026.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>ASTAPLE | EEE, <strong>HK PolyU</strong></p>
