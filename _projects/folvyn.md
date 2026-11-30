@@ -16,7 +16,7 @@ related_publications: false
   <p><strong>Use AI. Keep confidential documents local.</strong> Folvyn combines online AI planning with local document processing for confidential document workflows.</p>
 
   <dl class="folvyn-facts">
-    <div><dt>Person-in-Charge (PIC)</dt><dd>Yaxin Xiao</dd></div>
+    <div><dt>Team</dt><dd>Yaxin Xiao<br>Haoyang Li<br>Haobin Ke</dd></div>
     <div><dt>Funding institution</dt><dd>The Hong Kong Polytechnic University</dd></div>
     <div><dt>Award date</dt><dd>25 November 2026</dd></div>
   </dl>
